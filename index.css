@@ -1,0 +1,62 @@
+.nav{
+ background-color: rgb(94, 33, 33);
+ color: white;
+ padding: 20px;
+ text-align: center; 
+ 
+}
+.home{
+    background-color:rgb(42, 41, 41); 
+            text-align: center;
+            color: rgb(249, 252, 252) ;
+            padding: 20px;                  
+}
+
+.gt{
+    background: white;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+            box-sizing: content-box;
+            border-radius: 5px;
+            
+}
+ body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        .rx{
+             background: white;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+            box-sizing: content-box;        
+        }
+        .ninja{
+             background: white;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+            box-sizing: content-box;
+
+        }
+        
+        
+
+        
+        .last{
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .regi{
+            background-color: white;
+           padding: 10px;
+            text-align: center;
+          border: 2px solid black;
+          margin: 20px 600px 600px 600px;
+          background-color: rgb(202, 184, 161);   
+        }
+      
